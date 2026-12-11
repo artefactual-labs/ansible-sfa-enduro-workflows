@@ -114,6 +114,7 @@ sfa_dips_actapro_oidc_client_secret: ""
 sfa_dips_actapro_oidc_username: ""
 sfa_dips_actapro_oidc_password: ""
 sfa_dips_actapro_oidc_scopes: ""
+sfa_dips_actapro_oidc_grant_type: ""
 sfa_dips_actapro_oidc_token_expiry_leeway: "30s"
 sfa_dips_actapro_oidc_retry_max_attempts: 3
 sfa_dips_actapro_oidc_retry_initial_interval: "500ms"
